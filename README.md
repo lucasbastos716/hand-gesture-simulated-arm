@@ -1,0 +1,1 @@
+Example pipeline: Webcam img -> input prep (color conversion, img formatting) -> MediaPipe hand tracking -> feature processing -> gesture classifier -> robot command

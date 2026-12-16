@@ -1,0 +1,8 @@
+Package	Import name	Purpose
+MediaPipe	mediapipe	Detects hands and extracts 21 landmarks
+OpenCV	cv2	Webcam access, image processing, and displaying video
+NumPy	numpy	Numerical operations and array handling
+Pandas	pandas	Loading and processing the HaGRID CSV dataset
+Scikit-learn	sklearn	Training and evaluating the Random Forest
+Joblib	joblib	Saving and loading the trained ML model
+PyBullet	pybullet	Physics simulation for robotics
